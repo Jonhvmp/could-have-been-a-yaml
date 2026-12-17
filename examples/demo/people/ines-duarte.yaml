@@ -1,0 +1,22 @@
+id: ines-duarte
+name: Ines Duarte
+aliases: [Ines, Inês, "Agnes (transcriber error)"]
+relation: lead
+organizations: [{org: quillmere-foods, role: "operations director"}]
+headline: "Operations director at Quillmere Foods and owner of the pain: invoices checked by hand by one person."
+facts:
+  - {type: role, claim: "Runs operations; the invoice team of four reports to her.", src: 2026-03-03-quillmere-foods-discovery, confidence: high}
+  - {type: pain, claim: "Only Paulo knows how to match supplier invoices. 'When he is out, we just wait.'", src: 2026-03-03-quillmere-foods-discovery, confidence: high}
+  - {type: number, claim: "About 60 hours a month on invoice checking, her own estimate.", src: 2026-03-10-quillmere-foods-plan, confidence: high}
+  - {type: decision_power, claim: "Can approve alone up to a limit she did not name; above it, the CFO decides.", src: 2026-03-03-quillmere-foods-discovery, confidence: medium}
+  - {type: objection, claim: "Was burned by a tool the team dropped in three weeks.", src: 2026-03-03-quillmere-foods-discovery, confidence: high}
+how_to_talk:
+  - "Start from the invoice close, not from the tool."
+  - "She answers with examples. Ask for the last time it happened."
+open_questions:
+  - "What is the limit she can approve alone?"
+research:
+  status: partial
+  checked: 2026-03-02
+  not_found: ["public talks or articles by her"]
+updated: 2026-03-10

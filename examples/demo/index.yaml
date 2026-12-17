@@ -1,0 +1,114 @@
+# Generated, never edit. Rebuild: python3 tools/calls.py index
+meetings:
+  - id: 2026-03-10-quillmere-foods-plan
+    kind: sales
+    title: 'Quillmere Foods: the plan, presented live'
+    participants:
+      - ines-duarte
+      - sam-rivera
+      - theo-park
+    organizations:
+      - quillmere-foods
+      - tallowick
+    projects:
+      - quillmere-invoices
+    summary: Ines confirms the problem and the hours, hears the price after that, and approves six weeks.
+    path: meetings/2026/2026-03-10-quillmere-foods-plan/meeting.md
+  - id: 2026-03-05-mentor-pricing
+    kind: mentor
+    title: 'Mara: sell the result, not the seat'
+    participants:
+      - mara-lindqvist
+      - sam-rivera
+    organizations:
+      - tallowick
+    projects:
+      - quillmere-invoices
+    summary: Mara replaces the monthly seat with a fixed price for a result, and tells Sam to ask for the hours first.
+    path: meetings/2026/2026-03-05-mentor-pricing/meeting.md
+  - id: 2026-03-03-quillmere-foods-discovery
+    kind: sales
+    title: 'Quillmere Foods: first conversation'
+    participants:
+      - ines-duarte
+      - sam-rivera
+      - theo-park
+    organizations:
+      - quillmere-foods
+      - tallowick
+    projects:
+      - quillmere-invoices
+    summary: 'Ines names the pain: the close stops when Paulo is out. She asks for a plan, not a price list.'
+    path: meetings/2026/2026-03-03-quillmere-foods-discovery/meeting.md
+people:
+  - id: ines-duarte
+    name: Ines Duarte
+    aliases:
+      - Ines
+      - Inês
+      - Agnes (transcriber error)
+    relation: lead
+    organizations:
+      - quillmere-foods
+    headline: 'Operations director at Quillmere Foods and owner of the pain: invoices checked by hand by one person.'
+    meetings: 2
+    research: partial
+  - id: mara-lindqvist
+    name: Mara Lindqvist
+    aliases:
+      - Mara
+    relation: mentor
+    organizations: []
+    headline: Sales mentor. Teaches by making you say the line out loud.
+    meetings: 1
+    research: none
+  - id: sam-rivera
+    name: Sam Rivera
+    aliases:
+      - Sam
+      - San (transcriber error)
+    relation: owner
+    organizations:
+      - tallowick
+    headline: Owner of this base. Runs Tallowick with Theo.
+    meetings: 3
+    research: done
+  - id: theo-park
+    name: Theo Park
+    aliases:
+      - Theo
+      - Teo
+    relation: partner
+    organizations:
+      - tallowick
+    headline: Sam's partner. Delivers the projects.
+    meetings: 2
+    research: done
+organizations:
+  - id: quillmere-foods
+    name: Quillmere Foods
+    aliases:
+      - Quilmere Foods
+      - Quill Mere Foods (transcriber error)
+    relation: client
+    headline: Food distributor with 80 people. First client of the invoice project.
+    research: partial
+  - id: tallowick
+    name: Tallowick
+    aliases: []
+    relation: own
+    headline: Helps small finance and operations teams stop depending on one person.
+    research: done
+projects:
+  - id: quillmere-invoices
+    name: Quillmere Foods, invoice checking
+    kind: deal
+    status: won
+    headline: Six weeks for four people to check supplier invoices without depending on one.
+    next_step: Theo sends the week-by-week plan; Ines picks the four people.
+notes: []
+ledger:
+  decisions: 3
+  commitments:
+    open: 3
+    done: 1

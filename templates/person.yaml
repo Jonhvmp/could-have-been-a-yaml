@@ -1,0 +1,12 @@
+id: {person_id}
+name: {full name}
+aliases: []            # how transcribers write it
+relation: {owner | partner | mentor | client | lead | channel | investor | vendor | community | client_team | lead_team}
+organizations: [{org: {org_id}, role: "{role}"}]
+headline: "{one line: who they are to us}"
+facts:
+  - {type: role, claim: "{claim}", src: {meeting_id}, confidence: high}
+how_to_talk: []        # what works with this person, from evidence
+open_questions: []
+research: {status: none}
+updated: {yyyy-mm-dd}

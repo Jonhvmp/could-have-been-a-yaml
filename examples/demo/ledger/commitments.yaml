@@ -1,0 +1,5 @@
+# Who owes what. Fields and allowed values: schema/records.yaml
+- {id: c-2026-03-10-1, owner: theo-park, to: ines-duarte, what: "Send the week-by-week plan.", due: 2026-03-13, projects: [quillmere-invoices], src: 2026-03-10-quillmere-foods-plan, status: open}
+- {id: c-2026-03-10-2, owner: ines-duarte, to: sam-rivera, what: "Pick the four people who join.", due: 2026-03-18, projects: [quillmere-invoices], src: 2026-03-10-quillmere-foods-plan, status: open}
+- {id: c-2026-03-05-1, owner: sam-rivera, to: mara-lindqvist, what: "Tell her how the new opening worked.", src: 2026-03-05-mentor-pricing, status: open}
+- {id: c-2026-03-03-1, owner: sam-rivera, to: ines-duarte, what: "Come back with a plan, not a price list.", projects: [quillmere-invoices], src: 2026-03-03-quillmere-foods-discovery, status: done, evidence: "Presented live on 2026-03-10.", checked: 2026-03-10}

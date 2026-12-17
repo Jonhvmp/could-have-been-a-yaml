@@ -1,0 +1,15 @@
+id: quillmere-foods
+name: Quillmere Foods
+aliases: [Quilmere Foods, "Quill Mere Foods (transcriber error)"]
+relation: client
+headline: "Food distributor with 80 people. First client of the invoice project."
+facts:
+  - {type: company, claim: "80 people, about 200 suppliers.", src: 2026-03-03-quillmere-foods-discovery}
+  - {type: pain, claim: "The monthly close slips whenever the invoice specialist is away.", src: 2026-03-03-quillmere-foods-discovery}
+open_questions:
+  - "Can we use them as a public case after the project?"
+research:
+  status: partial
+  checked: 2026-03-02
+  not_found: ["press about their systems"]
+updated: 2026-03-10

@@ -1,0 +1,7 @@
+# Filled by `python3 tools/calls.py init`. Edit by hand when something changes.
+owner: null            # person_id of whoever owns this base
+
+live:
+  source: wispr        # default for `calls.py live`: wispr | slaiky | file
+  host: local          # where the recorder runs: `local`, or an SSH alias from ~/.ssh/config
+  every_seconds: 20

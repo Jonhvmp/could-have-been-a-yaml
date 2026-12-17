@@ -1,0 +1,9 @@
+# Generated, never edit. Rebuild: python3 tools/calls.py index
+meetings: []
+people: []
+organizations: []
+projects: []
+notes: []
+ledger:
+  decisions: 0
+  commitments: {}

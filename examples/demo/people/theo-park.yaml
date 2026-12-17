@@ -1,0 +1,10 @@
+id: theo-park
+name: Theo Park
+aliases: [Theo, Teo]
+relation: partner
+organizations: [{org: tallowick, role: "co-founder, delivery"}]
+headline: "Sam's partner. Delivers the projects."
+facts:
+  - {type: way_of_working, claim: "Writes the week-by-week plan of every project.", src: 2026-03-10-quillmere-foods-plan, confidence: high}
+research: {status: done, checked: 2026-03-03}
+updated: 2026-03-10

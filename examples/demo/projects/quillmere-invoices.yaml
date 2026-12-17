@@ -1,0 +1,14 @@
+id: quillmere-invoices
+name: Quillmere Foods, invoice checking
+kind: deal
+status: won
+stage: "approved on the call of 2026-03-10; starts on 2026-03-23"
+headline: "Six weeks for four people to check supplier invoices without depending on one."
+organizations: [quillmere-foods]
+people: [ines-duarte, sam-rivera, theo-park]
+terms:
+  - {type: number, claim: "6,000 in total, fixed price, six weeks, four people.", src: 2026-03-10-quillmere-foods-plan, confidence: high}
+next_step: "Theo sends the week-by-week plan; Ines picks the four people."
+open_questions:
+  - "Who covers for Paulo in week one?"
+updated: 2026-03-10

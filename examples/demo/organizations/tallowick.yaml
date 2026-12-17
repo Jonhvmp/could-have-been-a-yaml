@@ -1,0 +1,9 @@
+id: tallowick
+name: Tallowick
+aliases: []
+relation: own
+headline: "Helps small finance and operations teams stop depending on one person."
+facts:
+  - {type: company, claim: "Two founders, sells six-week projects at a fixed price.", src: 2026-03-05-mentor-pricing}
+research: {status: done, checked: 2026-03-03}
+updated: 2026-03-05

@@ -1,0 +1,45 @@
+# Contract of every record. tools/calls.py reads this file, so a change here changes the check.
+version: 1
+fact:
+  required: [type, claim, src]
+  optional: [confidence, date, until, read]
+  type: [role, background, goal, pain, need, preference, objection, decision_power, way_of_working, ai_use, relationship, company, number, event, quote]
+  confidence: [high, medium, low]
+  read: [page, search-result]
+  src: meeting_id | note id | https URL | owner
+records:
+  meeting:
+    dir: meetings
+    required: [id, date, title, kind, participants, language, summary, recorder, speaker_labels]
+    optional: [start, duration_min, medium, mentioned, organizations, projects, follows, original]
+    kind: [sales, client, partner, mentor, internal, community, vendor]
+    speaker_labels: [reliable, unreliable, none]
+  person:
+    dir: people
+    required: [id, name, relation, headline, facts, research, updated]
+    optional: [aliases, organizations, open_questions, how_to_talk]
+    relation: [owner, partner, mentor, client, lead, channel, investor, vendor, community, client_team, lead_team]
+  organization:
+    dir: organizations
+    required: [id, name, relation, headline, facts, research, updated]
+    optional: [aliases, site, people, open_questions]
+    relation: [own, client, lead, channel, investor, vendor, community, prospecting]
+  project:
+    dir: projects
+    required: [id, name, kind, status, headline, next_step, updated]
+    optional: [organizations, people, stage, owner, facts, terms, open_questions, links]
+    kind: [product, deal, engagement, partnership]
+    status: [active, waiting, paused, won, lost, superseded]
+  research:
+    required: [status]
+    optional: [checked, sources, not_found]
+    status: [none, partial, done]
+ledger:
+  decisions:
+    required: [id, date, what, src, status]
+    optional: [why, by, projects, replaces, note]
+    status: [holds, replaced, proposed]
+  commitments:
+    required: [id, owner, what, src, status]
+    optional: [to, due, projects, evidence, checked, note]
+    status: [open, done, dropped, unverified]

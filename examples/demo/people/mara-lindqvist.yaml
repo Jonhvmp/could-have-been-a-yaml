@@ -1,0 +1,11 @@
+id: mara-lindqvist
+name: Mara Lindqvist
+aliases: [Mara]
+relation: mentor
+headline: "Sales mentor. Teaches by making you say the line out loud."
+facts:
+  - {type: way_of_working, claim: "Asks for a live deal and corrects the exact sentence.", src: 2026-03-05-mentor-pricing, confidence: high}
+open_questions:
+  - "Would she introduce us to two operations directors?"
+research: {status: none}
+updated: 2026-03-05

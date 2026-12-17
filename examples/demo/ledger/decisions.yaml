@@ -1,0 +1,4 @@
+# Decisions, newest last. Fields and allowed values: schema/records.yaml
+- {id: d-2026-03-03-1, date: 2026-03-03, what: "Charge Quillmere Foods per seat, every month.", by: [sam-rivera, theo-park], projects: [quillmere-invoices], src: 2026-03-03-quillmere-foods-discovery, status: replaced}
+- {id: d-2026-03-05-1, date: 2026-03-05, what: "Sell the result: fixed price, six weeks, one process.", why: "Ines fears paying for a tool nobody uses.", by: [sam-rivera, mara-lindqvist], projects: [quillmere-invoices], src: 2026-03-05-mentor-pricing, replaces: [d-2026-03-03-1], status: holds}
+- {id: d-2026-03-10-1, date: 2026-03-10, what: "Measure invoice hours in week one and again in week six.", by: [ines-duarte, sam-rivera], projects: [quillmere-invoices], src: 2026-03-10-quillmere-foods-plan, status: holds}

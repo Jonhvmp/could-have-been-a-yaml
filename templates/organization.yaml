@@ -1,0 +1,11 @@
+id: {org_id}
+name: {name}
+aliases: []
+relation: {own | client | lead | channel | investor | vendor | community | prospecting}
+site: {url}
+headline: "{one line}"
+facts:
+  - {type: company, claim: "{claim}", src: {meeting_id}}
+open_questions: []
+research: {status: none}
+updated: {yyyy-mm-dd}

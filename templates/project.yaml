@@ -1,0 +1,12 @@
+id: {project_id}
+name: {name}
+kind: {product | deal | engagement | partnership}
+status: {active | waiting | paused | won | lost | superseded}
+stage: "{where it is}"
+headline: "{one line}"
+organizations: []
+people: []
+terms: []              # price and scope that were really offered, with src
+next_step: "{one action}"
+open_questions: []
+updated: {yyyy-mm-dd}
