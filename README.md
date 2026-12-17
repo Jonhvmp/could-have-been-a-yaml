@@ -1,4 +1,6 @@
-# Agent-native calls
+# could-have-been-a-yaml
+
+**This call could have been a YAML. Now it is.**
 
 A folder structure that lets your AI agent remember every call you have: who the people are, what they told you, what was decided and who owes what. Plain Markdown and YAML, one small Python tool, no server.
 

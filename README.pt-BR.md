@@ -1,4 +1,6 @@
-# Agent-native calls
+# could-have-been-a-yaml
+
+**Essa call podia ter sido um YAML. Agora é.**
 
 Uma estrutura de pastas para o seu agente de IA lembrar de todas as suas calls: quem são as pessoas, o que elas contaram, o que foi decidido e quem deve o quê. Só Markdown e YAML, uma ferramenta pequena em Python e nenhum servidor.
 
