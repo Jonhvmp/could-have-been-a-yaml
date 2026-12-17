@@ -4,7 +4,7 @@
 
 A folder structure that lets your AI agent remember every call you have: who the people are, what they told you, what was decided and who owes what. Plain Markdown and YAML, one small Python tool, no server.
 
-[Leia em português](README.pt-BR.md)
+**[Read the docs](https://jonhvmp.github.io/could-have-been-a-yaml/)** · [Em português](README.pt-BR.md)
 
 > **Keep your copy private.** A filled base holds other people's words. Click **Use this template → Create a new repository → Private**, or just keep it on your disk.
 

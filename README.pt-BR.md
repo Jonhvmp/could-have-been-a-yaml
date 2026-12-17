@@ -4,7 +4,7 @@
 
 Uma estrutura de pastas para o seu agente de IA lembrar de todas as suas calls: quem são as pessoas, o que elas contaram, o que foi decidido e quem deve o quê. Só Markdown e YAML, uma ferramenta pequena em Python e nenhum servidor.
 
-[Read in English](README.md)
+**[Leia a documentação](https://jonhvmp.github.io/could-have-been-a-yaml/pt/)** · [In English](README.md)
 
 > **Deixe a sua cópia privada.** Uma base preenchida guarda a fala de outras pessoas. Clique em **Use this template → Create a new repository → Private**, ou deixe só no seu computador.
 

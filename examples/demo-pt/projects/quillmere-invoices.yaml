@@ -1,0 +1,14 @@
+id: quillmere-invoices
+name: Quillmere Foods, conferência de notas
+kind: engagement
+status: active
+stage: "aprovado na call de 10/03/2026; começa em 23/03/2026"
+headline: "Seis semanas para quatro pessoas conferirem as notas sem depender de uma."
+organizations: [quillmere-foods]
+people: [ines-duarte, sam-rivera, theo-park]
+terms:
+  - {type: number, claim: "R$ 6.000 no total, preço fechado, seis semanas, quatro pessoas.", src: 2026-03-10-quillmere-foods-plan, confidence: high}
+next_step: "Theo manda o plano semana a semana; Ines escolhe as quatro pessoas."
+open_questions:
+  - "Quem cobre o Paulo na primeira semana?"
+updated: 2026-03-10

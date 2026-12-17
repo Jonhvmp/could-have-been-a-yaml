@@ -1,0 +1,11 @@
+id: mara-lindqvist
+name: Mara Lindqvist
+aliases: [Mara]
+relation: mentor
+headline: "Mentora de vendas. Ensina fazendo você dizer a frase em voz alta."
+facts:
+  - {type: way_of_working, claim: "Pede um negócio de verdade e corrige a frase exata.", src: 2026-03-05-mentor-pricing, confidence: high}
+open_questions:
+  - "Ela nos apresentaria a duas pessoas que dirigem operações?"
+research: {status: none}
+updated: 2026-03-05

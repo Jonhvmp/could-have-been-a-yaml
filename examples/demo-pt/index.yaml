@@ -1,0 +1,114 @@
+# Generated, never edit. Rebuild: python3 tools/calls.py index
+meetings:
+  - id: 2026-03-10-quillmere-foods-plan
+    kind: sales
+    title: 'Quillmere Foods: o plano, apresentado ao vivo'
+    participants:
+      - ines-duarte
+      - sam-rivera
+      - theo-park
+    organizations:
+      - quillmere-foods
+      - tallowick
+    projects:
+      - quillmere-invoices
+    summary: Ines confirma o problema e as horas, ouve o preço depois disso e aprova seis semanas.
+    path: meetings/2026/2026-03-10-quillmere-foods-plan/meeting.md
+  - id: 2026-03-05-mentor-pricing
+    kind: mentor
+    title: 'Mara: venda o resultado, não a cadeira'
+    participants:
+      - mara-lindqvist
+      - sam-rivera
+    organizations:
+      - tallowick
+    projects:
+      - quillmere-invoices
+    summary: Mara troca a mensalidade por pessoa por um preço fechado pelo resultado, e diz para perguntar as horas antes.
+    path: meetings/2026/2026-03-05-mentor-pricing/meeting.md
+  - id: 2026-03-03-quillmere-foods-discovery
+    kind: sales
+    title: 'Quillmere Foods: primeira conversa'
+    participants:
+      - ines-duarte
+      - sam-rivera
+      - theo-park
+    organizations:
+      - quillmere-foods
+      - tallowick
+    projects:
+      - quillmere-invoices
+    summary: 'Ines conta a dor: o fechamento para quando o Paulo falta. Ela pede um plano, não uma lista de preços.'
+    path: meetings/2026/2026-03-03-quillmere-foods-discovery/meeting.md
+people:
+  - id: ines-duarte
+    name: Ines Duarte
+    aliases:
+      - Ines
+      - Inês
+      - Agnes (erro do transcritor)
+    relation: lead
+    organizations:
+      - quillmere-foods
+    headline: 'Diretora de operações da Quillmere Foods e dona da dor: notas conferidas à mão por uma pessoa só.'
+    meetings: 2
+    research: partial
+  - id: mara-lindqvist
+    name: Mara Lindqvist
+    aliases:
+      - Mara
+    relation: mentor
+    organizations: []
+    headline: Mentora de vendas. Ensina fazendo você dizer a frase em voz alta.
+    meetings: 1
+    research: none
+  - id: sam-rivera
+    name: Sam Rivera
+    aliases:
+      - Sam
+      - San (erro do transcritor)
+    relation: owner
+    organizations:
+      - tallowick
+    headline: Dono(a) desta base. Toca a Tallowick com Theo.
+    meetings: 3
+    research: done
+  - id: theo-park
+    name: Theo Park
+    aliases:
+      - Theo
+      - Teo
+    relation: partner
+    organizations:
+      - tallowick
+    headline: Divide a Tallowick com Sam. Entrega os projetos.
+    meetings: 2
+    research: done
+organizations:
+  - id: quillmere-foods
+    name: Quillmere Foods
+    aliases:
+      - Quilmere Foods
+      - Quill Mere Foods (erro do transcritor)
+    relation: client
+    headline: Distribuidora de alimentos com 80 pessoas. Primeira cliente do projeto de notas.
+    research: partial
+  - id: tallowick
+    name: Tallowick
+    aliases: []
+    relation: own
+    headline: Ajuda times pequenos de finanças e operações a não depender de uma pessoa só.
+    research: done
+projects:
+  - id: quillmere-invoices
+    name: Quillmere Foods, conferência de notas
+    kind: engagement
+    status: active
+    headline: Seis semanas para quatro pessoas conferirem as notas sem depender de uma.
+    next_step: Theo manda o plano semana a semana; Ines escolhe as quatro pessoas.
+notes: []
+ledger:
+  decisions: 3
+  commitments:
+    open: 3
+    done: 1

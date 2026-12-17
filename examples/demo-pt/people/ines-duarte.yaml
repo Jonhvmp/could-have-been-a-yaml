@@ -1,0 +1,22 @@
+id: ines-duarte
+name: Ines Duarte
+aliases: [Ines, Inês, "Agnes (erro do transcritor)"]
+relation: lead
+organizations: [{org: quillmere-foods, role: "diretora de operações"}]
+headline: "Diretora de operações da Quillmere Foods e dona da dor: notas conferidas à mão por uma pessoa só."
+facts:
+  - {type: role, claim: "Cuida de operações; a equipe de notas, com quatro pessoas, responde a ela.", src: 2026-03-03-quillmere-foods-discovery, confidence: high}
+  - {type: pain, claim: "Só o Paulo sabe conferir as notas dos fornecedores. 'Quando ele falta, a gente só espera.'", src: 2026-03-03-quillmere-foods-discovery, confidence: high}
+  - {type: number, claim: "Cerca de 60 horas por mês conferindo notas, estimativa dela.", src: 2026-03-10-quillmere-foods-plan, confidence: high}
+  - {type: decision_power, claim: "Aprova sozinha até um limite que não disse; acima dele, decide a diretoria financeira.", src: 2026-03-03-quillmere-foods-discovery, confidence: medium}
+  - {type: objection, claim: "Já se queimou com uma ferramenta que o time largou em três semanas.", src: 2026-03-03-quillmere-foods-discovery, confidence: high}
+how_to_talk:
+  - "Comece pelo fechamento das notas, não pela ferramenta."
+  - "Ela responde com exemplos. Pergunte quando foi a última vez."
+open_questions:
+  - "Qual é o limite que ela aprova sozinha?"
+research:
+  status: partial
+  checked: 2026-03-02
+  not_found: ["palestras ou artigos públicos dela"]
+updated: 2026-03-10

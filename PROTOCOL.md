@@ -15,7 +15,7 @@ summary: Deterministic rules for writing to the calls base.
 
 ## 2. After a meeting (same session)
 1. `calls.py new meeting {meeting_id}` → creates the folder from the template.
-2. `calls.py pull {meeting_id}` → saves the transcript, unedited. Other recorder: write `transcript.md` by hand, one line per turn, `[mm:ss] who: text`, with the recorder and its known errors in the header. When an improved version exists, it replaces the live one (`--force`).
+2. `calls.py pull {meeting_id}` → saves the transcript word for word (it joins consecutive lines of one speaker and adds a header). Other recorder: write `transcript.md` by hand, one line per turn, `[mm:ss] who: text`, with the recorder and its known errors in the header. When an improved version exists, it replaces the live one (`--force`).
 3. `meeting.md` → frontmatter first (participants, organizations, projects, one-line `summary`), then the body: what was said, decided, promised, corrections of what our side said wrong, open items.
 4. **People**: every participant gets a record (`calls.py new person {id}`). Add only new facts, each with `src: {meeting_id}`. Fact contradicted ⇒ set `until` on the old one, add the new one. NEVER delete silently.
 5. **Organizations and projects**: update `status`, `stage`, `next_step`.
@@ -23,6 +23,8 @@ summary: Deterministic rules for writing to the calls base.
 7. **Research queue**: new or thin person → §4.
 8. `calls.py index && calls.py check` → MUST print `ok`.
 9. Tell {owner} in ≤ 5 lines: decisions, what they owe, what stayed open.
+
+Many old calls in `inbox/` ⇒ oldest first, because later calls correct earlier ones. Old promises nobody checked ⇒ `unverified`, not `open`.
 
 ## 3. Live meeting
 1. `calls.py brief` for everyone expected, before it starts.

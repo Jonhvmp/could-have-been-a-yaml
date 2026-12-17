@@ -15,6 +15,7 @@ import calls  # noqa: E402
 CALL = "meetings/2026/2026-03-03-quillmere-foods-discovery"
 
 
+@unittest.skipUnless((REPO / "examples/demo").exists(), "examples/ was removed from this copy")
 class Base(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
@@ -66,6 +67,10 @@ class Check(Base):
                 self.swap("people/theo-park.yaml", "Delivers the projects.", f"Delivers. {text}")
                 self.assertProblem(f"{label} found")
                 p.write_text(before, encoding="utf-8")
+
+    def test_private_data_in_the_ledger(self):
+        self.swap("ledger/commitments.yaml", "Send the week-by-week plan.", "Call Theo at +1 555 010 9999.")
+        self.assertProblem("ledger/commitments.yaml c-2026-03-10-1: phone found")
 
     def test_done_needs_evidence(self):
         self.swap("ledger/commitments.yaml", ', evidence: "Presented live on 2026-03-10."', "")

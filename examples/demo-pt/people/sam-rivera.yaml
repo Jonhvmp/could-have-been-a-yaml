@@ -1,0 +1,10 @@
+id: sam-rivera
+name: Sam Rivera
+aliases: [Sam, "San (erro do transcritor)"]
+relation: owner
+organizations: [{org: tallowick, role: "fundador(a)"}]
+headline: "Dono(a) desta base. Toca a Tallowick com Theo."
+facts:
+  - {type: way_of_working, claim: "Está começando em vendas: quer frases prontas para dizer.", src: owner}
+research: {status: done, checked: 2026-03-03}
+updated: 2026-03-10

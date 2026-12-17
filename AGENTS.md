@@ -36,6 +36,7 @@ Never saw a filled base? Look at `examples/demo`: `python3 tools/calls.py --root
 | `templates/` | skeletons, used by `calls.py new` | |
 | `inbox/` | raw material not filed yet | |
 | `archive/` | retired records | |
+| `docs/` | the website of the template, not part of the base. Ignore it; the owner may delete it | |
 
 ## Task → what to do
 | Task | Do |

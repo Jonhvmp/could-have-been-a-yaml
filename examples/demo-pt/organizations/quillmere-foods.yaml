@@ -1,0 +1,15 @@
+id: quillmere-foods
+name: Quillmere Foods
+aliases: [Quilmere Foods, "Quill Mere Foods (erro do transcritor)"]
+relation: client
+headline: "Distribuidora de alimentos com 80 pessoas. Primeira cliente do projeto de notas."
+facts:
+  - {type: company, claim: "80 pessoas, cerca de 200 fornecedores.", src: 2026-03-03-quillmere-foods-discovery}
+  - {type: pain, claim: "O fechamento do mês atrasa sempre que o especialista em notas falta.", src: 2026-03-03-quillmere-foods-discovery}
+open_questions:
+  - "Podemos usar a empresa como caso público depois do projeto?"
+research:
+  status: partial
+  checked: 2026-03-02
+  not_found: ["notícias sobre os sistemas deles"]
+updated: 2026-03-10

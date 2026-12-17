@@ -1,0 +1,9 @@
+id: tallowick
+name: Tallowick
+aliases: []
+relation: own
+headline: "Ajuda times pequenos de finanças e operações a não depender de uma pessoa só."
+facts:
+  - {type: company, claim: "Duas pessoas no comando, vende projetos de seis semanas com preço fechado.", src: 2026-03-05-mentor-pricing}
+research: {status: done, checked: 2026-03-03}
+updated: 2026-03-05

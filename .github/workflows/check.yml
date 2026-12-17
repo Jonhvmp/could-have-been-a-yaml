@@ -16,5 +16,10 @@ jobs:
           python-version: ${{ matrix.python }}
       - run: pip install -r requirements.txt
       - run: python3 tools/calls.py check
-      - run: python3 tools/calls.py --root examples/demo check
+      - name: check the example bases
+        run: |
+          for ledger in examples/*/ledger; do
+            [ -d "$ledger" ] || continue
+            python3 tools/calls.py --root "$(dirname "$ledger")" check || exit 1
+          done
       - run: python3 -m unittest discover -s tests

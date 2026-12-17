@@ -172,6 +172,10 @@ def problems(db):
     def refs(where, kind, ids):
         bad.extend(f"{where}: unknown {kind} {i}" for i in as_list(ids) if i not in db[kind])
 
+    def private(where, text):
+        text = re.sub(r"https://\S+", "", text)
+        bad.extend(f"{where}: {label} found, keep it out of records" for label, rx in PRIVATE.items() if rx.search(text))
+
     for kind in ("meeting", "person", "organization", "project"):
         for rid, rec in db[kind].items():
             where = rel(rec["_path"])
@@ -188,8 +192,7 @@ def problems(db):
             if rec.get("research"):
                 fields(f"{where} research", rec["research"], SCHEMA["records"]["research"])
             if kind != "meeting":
-                text = re.sub(r"https://\S+", "", read(rec["_path"]))
-                bad.extend(f"{where}: {label} found, keep it out of records" for label, rx in PRIVATE.items() if rx.search(text))
+                private(where, read(rec["_path"]))
 
     for mid, m in db["meeting"].items():
         where = rel(m["_path"])
@@ -214,6 +217,7 @@ def problems(db):
         ids = [r.get("id") for r in db[name]]
         for rec in db[name]:
             where = f"ledger/{name}.yaml {rec.get('id')}"
+            private(where, "\n".join(str(v) for v in rec.values()) if isinstance(rec, dict) else "")
             fields(where, rec, SCHEMA["ledger"][name])
             source(where, rec.get("src"))
             refs(where, "project", rec.get("projects"))

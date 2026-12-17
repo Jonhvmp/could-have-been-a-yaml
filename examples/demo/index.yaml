@@ -102,8 +102,8 @@ organizations:
 projects:
   - id: quillmere-invoices
     name: Quillmere Foods, invoice checking
-    kind: deal
-    status: won
+    kind: engagement
+    status: active
     headline: Six weeks for four people to check supplier invoices without depending on one.
     next_step: Theo sends the week-by-week plan; Ines picks the four people.
 notes: []

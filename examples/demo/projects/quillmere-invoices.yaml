@@ -1,7 +1,7 @@
 id: quillmere-invoices
 name: Quillmere Foods, invoice checking
-kind: deal
-status: won
+kind: engagement
+status: active
 stage: "approved on the call of 2026-03-10; starts on 2026-03-23"
 headline: "Six weeks for four people to check supplier invoices without depending on one."
 organizations: [quillmere-foods]

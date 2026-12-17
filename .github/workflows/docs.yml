@@ -1,0 +1,41 @@
+name: docs
+on:
+  push:
+    branches: [main]
+    paths: [docs/**, examples/**, schema/**, tools/**, .github/workflows/docs.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    # Only the original repository has this site. Your private copy never publishes anything.
+    if: github.repository == 'Jonhvmp/could-have-been-a-yaml'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: docs/package-lock.json
+      - run: python3 -m venv /tmp/venv && /tmp/venv/bin/pip install -q -r requirements.txt && echo /tmp/venv/bin >> "$GITHUB_PATH"
+      - run: npm ci
+        working-directory: docs
+      - run: npm run build
+        working-directory: docs
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs/.vitepress/dist
+      - id: deploy
+        uses: actions/deploy-pages@v4

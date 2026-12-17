@@ -1,0 +1,10 @@
+id: theo-park
+name: Theo Park
+aliases: [Theo, Teo]
+relation: partner
+organizations: [{org: tallowick, role: "sócio(a), entrega"}]
+headline: "Divide a Tallowick com Sam. Entrega os projetos."
+facts:
+  - {type: way_of_working, claim: "Escreve o plano semana a semana de cada projeto.", src: 2026-03-10-quillmere-foods-plan, confidence: high}
+research: {status: done, checked: 2026-03-03}
+updated: 2026-03-10
